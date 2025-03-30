@@ -9,7 +9,6 @@ When creating an issue, make sure to follow these steps:
   - [ ] Include screenshots/logs if applicable.
 - [ ] **Labels**: Add relevant labels (e.g., bug, feature).
 - [ ] **Assignees**: Assign someone or leave unassigned.
-- [ ] **Milestones**: Add a milestone if related to a release or sprint.
 
 ## Issue Types
 
