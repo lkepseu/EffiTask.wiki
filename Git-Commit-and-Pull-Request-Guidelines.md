@@ -1,5 +1,3 @@
-# Git Commit and Pull Request Best Practices
-
 ## Commits
 - **Be clear and concise:** Commit messages should explain what the commit does and why.
 - **Recommended format:** Follow the [Conventional Commits](https://www.conventionalcommits.org/) convention.
