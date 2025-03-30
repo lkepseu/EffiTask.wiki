@@ -12,9 +12,14 @@
 - **Clean merge:** Use `rebase` to keep a linear history, or `squash` to combine multiple commits.
 
 ## Example Commit Messages
-- `feat(user-auth): add Google login functionality`
-- `fix(ui): fix display bug on homepage`
-- `docs(readme): update dependencies section`
+- `feat(auth): implement JWT authentication`
+- `fix(api): resolve issue with user data fetching`
+- `chore(build): optimize build process for faster compilation`
+- `docs(readme): update project setup instructions`
+- `build(ci): add SonarQube analysis step`
+- `test(unit): add tests for user registration function`
+- `security(auth): fix vulnerability in password hashing`
+
 
 ## Merge Policy
 - **Rebase before merging:** Keep a clean commit history using `git rebase`.
