@@ -1,27 +1,27 @@
-# Bonnes pratiques de gestion des commits et des pull requests
+# Git Commit and Pull Request Best Practices
 
 ## Commits
-- **Soyez clair et précis :** Les messages de commit doivent décrire ce que le commit accomplit et pourquoi.
-- **Format recommandé :** Suivez la convention des [commits conventionnels](https://www.conventionalcommits.org/).
-- **Commits atomiques :** Chaque commit doit être indépendant et traiter un seul sujet.
-- **Pas de fichiers inutiles :** Ne pas inclure de fichiers temporaires ou de build dans les commits.
+- **Be clear and concise:** Commit messages should explain what the commit does and why.
+- **Recommended format:** Follow the [Conventional Commits](https://www.conventionalcommits.org/) convention.
+- **Atomic commits:** Each commit should address a single, logical unit of work.
+- **Avoid irrelevant files:** Do not include temporary or build files in commits.
 
 ## Pull Requests
-- **Petites PRs spécifiques :** Créez des PRs petites et ciblées pour faciliter la revue.
-- **Description complète :** Ajoutez une description détaillée et des liens vers les issues.
-- **Revue de code :** Chaque PR doit être revue par au moins un autre membre avant d’être fusionnée.
-- **Tests :** Assurez-vous que tous les tests sont passés et couverts avant de soumettre une PR.
-- **Fusion propre :** Utilisez `rebase` pour un historique linéaire ou `squash` pour combiner les commits.
+- **Small, focused PRs:** Create small and focused PRs to make the review process easier.
+- **Complete description:** Add a detailed description and link to related issues.
+- **Code review:** Every PR should be reviewed by at least one other person before merging.
+- **Tests:** Ensure all tests are passing and adequately covered before submitting a PR.
+- **Clean merge:** Use `rebase` to keep a linear history, or `squash` to combine multiple commits.
 
-## Exemples de messages de commit
-- `feat(user-auth): ajout de la fonctionnalité de connexion avec Google`
-- `fix(ui): correction du bug d'affichage sur la page d'accueil`
-- `docs(readme): mise à jour de la section des dépendances`
+## Example Commit Messages
+- `feat(user-auth): add Google login functionality`
+- `fix(ui): fix display bug on homepage`
+- `docs(readme): update dependencies section`
 
-## Politique de fusion
-- **Rebase avant de fusionner :** Gardez un historique de commit propre en utilisant `git rebase`.
-- **Squash vs Merge Commit :** Utilisez `squash` pour des PRs avec de nombreux petits commits, sinon fusionnez avec un commit classique.
+## Merge Policy
+- **Rebase before merging:** Keep a clean commit history using `git rebase`.
+- **Squash vs Merge Commit:** Use `squash` for PRs with many small commits; otherwise, merge with a standard commit.
 
-## Rappels
-- **Utilisez les labels et assignez des reviewers** pour chaque PR.
-- **Ne fusionnez pas de PR avec des tests échoués**.
+## Reminders
+- **Use labels and assign reviewers** for each PR.
+- **Do not merge PRs with failing tests.**
