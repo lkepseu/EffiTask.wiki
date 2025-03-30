@@ -1,5 +1,3 @@
-# Git Flow - Development workflow
-
 This document describes the Git Flow workflow used to manage project branches and versions.
 
 ## Main branches
@@ -17,12 +15,12 @@ This document describes the Git Flow workflow used to manage project branches an
 Feature branches are used to develop new functionalities. They are created from `develop` and merged into `develop` when work is complete.
 
 - Creating a feature branch :
-  ``bash
+  ```bash
   git flow feature start <feature-name>
   ```
 
 - End feature branch:
-  ``bash
+  ```bash
   git flow feature finish <feature-name>
   ```
 
@@ -31,12 +29,12 @@ Feature branches are used to develop new functionalities. They are created from 
 Release branches are used to prepare new versions. They are created from `develop` and merged into `main` and `develop` once the version is ready.
 
 - Create a release branch :
-  ``bash
+  ```bash
   git flow release start <release-name>
   ```
 
 - End a release branch (merge into `main` and `develop`):
-  ``bash
+  ```bash
   git flow release finish <name-release>
   ```
 
@@ -45,7 +43,7 @@ Release branches are used to prepare new versions. They are created from `develo
 Hotfix branches are used to fix bugs in production. They are created from `main` and merged into `main` and `develop` after correction.
 
 - Create a bug fix branch :
-  ``bash
+  ```bash
   git flow hotfix start <name-hotfix>
   ```
 
