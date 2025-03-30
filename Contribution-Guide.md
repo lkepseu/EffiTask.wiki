@@ -81,93 +81,13 @@ Once your work is complete, open a **pull request (PR)** to merge your changes b
 
 ### Pull Request Checklist
 
-- [ ] Issue linked to the PR (if applicable)
-- [ ] Code has been tested and works as expected
-- [ ] Documentation has been updated (if applicable)
-- [ ] PR is up-to-date with the latest `develop` branch
-
-' ### Pull Request Checklist
-
-' Before submitting your pull request (PR), please ensure that the following items have been addressed.
-' This checklist will help ensure the quality and maintainability of the codebase and provide clarity for reviewers.
-
-' 1. **[ ] Issue Linked to the PR (if applicable)**
-' If your pull request resolves an issue, be sure to link the issue to the PR. This will help us track what has been resolved
-' and allow GitHub to automatically close the issue once the PR is merged.
-' In the PR description, add a line such as:  
-' `Closes #<issue-number>` or `Fixes #<issue-number>`.
-' If the PR addresses multiple issues, list them:  
-' `Closes #<issue-number>, Fixes #<another-issue-number>`.
-
-' 2. **[ ] Code Has Been Tested and Works as Expected**
-' Ensure that your code has been tested thoroughly and that it behaves as expected.
-' - **Unit Tests**: If applicable, write unit tests for the new functionality or bug fixes. Ensure that all new code is covered by automated tests.
-' - **Manual Testing**: If necessary, manually test the feature to verify that it works in the context of the entire application.
-' - **Edge Cases**: Check for edge cases to prevent unexpected errors or failures in unusual conditions.
-'
-' After running your tests, ensure that they pass by running the test suite:
-' ```bash
-' npm run test
-' ```
-
-' - **CI/CD**: Ensure that your PR is passing all checks in the CI/CD pipeline (e.g., GitHub Actions or another service). The status of these checks will appear at the bottom of your PR. If any checks fail, address the issues before submitting.
-
-' 3. **[ ] Documentation Has Been Updated (if applicable)**
-' If your changes involve updates to the functionality, structure, or behavior of the codebase, please ensure that the documentation is updated to reflect these changes.
-' - **Code Documentation**: Make sure the code is well-documented with comments explaining complex logic, parameters, return values, and any non-obvious behavior.
-' - **User Documentation**: If applicable, update the README, Wiki, or other user-facing documentation to reflect the new features, usage instructions, or bug fixes.
-' - **Example**: If you added a new API endpoint, make sure to update the API documentation with details on how to use the endpoint, including input, output, and possible error responses.
-
-' 4. **[ ] PR is Up-to-Date with the Latest `develop` Branch**
-' Before submitting the pull request, ensure that your branch is up to date with the latest changes in the `develop` branch. This helps prevent merge conflicts and ensures that your changes integrate smoothly with the latest code.
-' - **Rebase or Merge**: You can rebase or merge the `develop` branch into your feature branch. If you use rebase, use the following commands:
-' ```bash
-' git checkout develop
-' git pull origin develop
-' git checkout feature/your-feature-branch
-' git rebase develop
-' ```
-' If you encounter conflicts during rebase, resolve them manually, then continue the rebase process with:
-' ```bash
-' git rebase --continue
-' ```
-' Alternatively, if you prefer merging, run:
-' ```bash
-' git checkout develop
-' git pull origin develop
-' git checkout feature/your-feature-branch
-' git merge develop
-' ```
-' - **Test After Rebase**: After updating your branch, make sure that the code still works as expected by rerunning tests and performing any necessary manual testing.
-
-' 5. **[ ] Clear, Descriptive Commit Messages**
-' - **Commit Message Format**: Write clear, concise, and descriptive commit messages that explain what changes were made and why. Follow this convention:
-' - **`feat:`** for new features.
-' - **`fix:`** for bug fixes.
-' - **`docs:`** for documentation changes.
-' - **`style:`** for code formatting or style changes.
-' - **`refactor:`** for code changes that don't fix a bug or add a feature but improve code structure.
-' - **`test:`** for adding or modifying tests.
-' - **`chore:`** for tasks like updates to build tools or other non-code-related changes.
-
-' Example:
-' - `feat: add user authentication API`
-' - `fix: resolve issue with form validation`
-' - `docs: update README with new feature usage`
-
-' 6. **[ ] No Unrelated Changes**
-' Your PR should only include the changes relevant to the feature or bug fix you're working on. Avoid adding changes unrelated to the task at hand, such as code formatting changes, updates to dependencies (unless necessary), or refactorings not directly related to the current feature.
-
-' 7. **[ ] No Sensitive Information in the PR**
-' Double-check that no sensitive information (e.g., passwords, API keys) is exposed in the code, comments, or commit messages. This includes any environment variables that should not be hardcoded.
-
-' ---
-'
-' By following this checklist, you ensure that your contributions are well-documented, thoroughly tested, and easy to review. 
-' This also helps maintain the quality of the codebase and allows for smooth collaboration among the team.
-'
-' Thank you for contributing! 💻🚀
-
+- [ ] **Issue linked to the PR (if applicable)**: Link to an existing issue (use `Closes #issue-number`).
+- [ ] **Code has been tested and works as expected**: Ensure unit/integration tests pass and manual testing is done.
+- [ ] **Documentation has been updated (if applicable)**: Update README or API docs if functionality changes.
+- [ ] **Commit messages follow the project’s guidelines**: Use clear, concise messages with the appropriate format.
+- [ ] **PR is up-to-date with the latest `develop` branch**: Rebase or merge `develop` to keep the branch current.
+- [ ] **Code has been reviewed and approved by peers**: Get approval from at least one team member.
+- [ ] **No sensitive information in the code**: Ensure no passwords or API keys are included.
 
 ## Workflow Summary
 
