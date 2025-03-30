@@ -1,62 +1,62 @@
-# Git Flow - Workflow de Développement
+# Git Flow - Development workflow
 
-Ce document décrit le workflow Git Flow utilisé pour gérer les branches et les versions du projet.
+This document describes the Git Flow workflow used to manage project branches and versions.
 
-## Branches principales
+## Main branches
 
-1. **`main`** :
-   - Contient le code stable prêt à être déployé en production.
-   - Chaque commit dans cette branche doit être une version stable du projet.
+1. **`main`**:
+   - Contains stable code ready for production deployment.
+   - Each commit in this branch must be a stable version of the project.
 
-2. **`develop`** :
-   - Contient les derniers changements validés et les nouvelles fonctionnalités.
-   - La branche de développement à partir de laquelle les nouvelles fonctionnalités et corrections sont intégrées.
+2. **`develop`**:
+   - Contains the latest validated changes and new features.
+   - The development branch from which new features and fixes are integrated.
 
-## Branches de fonctionnalité (Feature)
+## Feature branches
 
-Les branches **feature** sont utilisées pour développer de nouvelles fonctionnalités. Elles sont créées à partir de `develop` et fusionnées dans `develop` lorsque le travail est terminé.
+Feature branches are used to develop new functionalities. They are created from `develop` and merged into `develop` when work is complete.
 
-- Créer une branche de fonctionnalité :
-  ```bash
-  git flow feature start <nom-feature>
+- Creating a feature branch :
+  ``bash
+  git flow feature start <feature-name>
   ```
 
-- Terminer la branche de fonctionnalité :
-  ```bash
-  git flow feature finish <nom-feature>
+- End feature branch:
+  ``bash
+  git flow feature finish <feature-name>
   ```
 
-## Branches de version (Release)
+## Release branches
 
-Les branches **release** sont utilisées pour préparer les nouvelles versions. Elles sont créées à partir de `develop` et fusionnées dans `main` et `develop` une fois la version prête.
+Release branches are used to prepare new versions. They are created from `develop` and merged into `main` and `develop` once the version is ready.
 
-- Créer une branche de version :
-  ```bash
-  git flow release start <nom-release>
+- Create a release branch :
+  ``bash
+  git flow release start <release-name>
   ```
 
-- Terminer une branche de version (fusionner dans `main` et `develop`) :
-  ```bash
-  git flow release finish <nom-release>
+- End a release branch (merge into `main` and `develop`):
+  ``bash
+  git flow release finish <name-release>
   ```
 
-## Branches de correction de bugs (Hotfix)
+## Hotfix branches
 
-Les branches **hotfix** sont utilisées pour corriger des bugs en production. Elles sont créées à partir de `main` et fusionnées dans `main` et `develop` après la correction.
+Hotfix branches are used to fix bugs in production. They are created from `main` and merged into `main` and `develop` after correction.
 
-- Créer une branche de correction de bug :
-  ```bash
-  git flow hotfix start <nom-hotfix>
+- Create a bug fix branch :
+  ``bash
+  git flow hotfix start <name-hotfix>
   ```
 
-- Terminer une branche de correction de bug (fusionner dans `main` et `develop`) :
+- End a bug-fix branch (merge into `main` and `develop`):
   ```bash
-  git flow hotfix finish <nom-hotfix>
+  git flow hotfix finish <name-hotfix>
   ```
 
-## Diagramme Git Flow
+## Git Flow diagram
 
-Voici un diagramme pour illustrer le flux de travail Git Flow :
+Here's a diagram to illustrate the Git Flow workflow:
 
 ```mermaid
 graph TD;
