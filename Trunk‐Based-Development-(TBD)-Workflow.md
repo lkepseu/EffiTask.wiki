@@ -46,12 +46,12 @@ Here’s a diagram illustrating the **Trunk-Based Development (TBD)** workflow:
 
 ```mermaid
 graph TD;
-    A[main] --> B[feature/*];
-    B --> A;
-    A --> C[CI pipeline];
-    C --> A;
-    A --> D[deploy to production];
-    D --> A;
+    A[main] --> B[feature/*]
+    B --> A
+    A --> C[CI Pipeline]
+    C --> A
+    A --> D[Deploy to Production]
+    D --> A
 ```
 
 ---
