@@ -13,5 +13,4 @@ Example:
 ### 3. Error handling
 - Explicit error handling**: Use `try-catch` blocks to handle errors, especially for asynchronous operations and network calls.
 - Error logging with Winston**: Use **Winston** to centralize and log errors in your application. This enables efficient log management to detect problems and perform rapid diagnostics.
-*** Translated with www.DeepL.com/Translator (free version) ***
 
