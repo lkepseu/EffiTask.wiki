@@ -4,7 +4,7 @@
 - Files : File names must correspond to the name of the main module or function, in **kebab-case**.
 
 Example:
-- `userController.js`
+- `userController.ts`
 - user-profile.vue`
 
 ### 2. Code organization and structure
