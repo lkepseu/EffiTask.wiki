@@ -1,5 +1,3 @@
-### 🧪 **Quality Process Evaluation – Based on ISO/IEC 25010**
-
 #### 📖 Overview
 
 This page provides a detailed evaluation of the **quality assurance processes** implemented in the **EffiTask** project, using the internationally recognized **ISO/IEC 25010 quality model**.  
