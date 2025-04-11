@@ -29,7 +29,7 @@ Security | Confidentiality | Token-based auth to be added. GDPR compliance to be
   | Non-repudiation | User action logs in progress. | server/utils/logger.ts, vercel logs
   | Auth & Authorization | JWT planned. Role-based access control to be integrated. | middleware/auth.ts, auth/token.ts (to planned) 
 Maintainability | Modifiability | Modular code. CI pipeline detects regressions. | Coveralls, Lighthouse CI
-  | Testability | Unit tests (Vitest) + E2E (Playwright) in place. | tests/unitary/, tests/e2e/
+  | Testability | Unit tests (Vitest) + E2E (Playwright) (to planned in remote but already working in local) | tests/unitary/, tests/e2e/
   | Analyzability | ESLint and SonarQube used for code quality. | .eslintrc, SonarQube analysis on CI Pipeline
 Portability | Adaptability | Fully responsive app (desktop + mobile) to planned. | layouts/, pages/ (to planned) 
   | Installability | Deployment automated via Vercel. Simple config. | CD Pipeline
