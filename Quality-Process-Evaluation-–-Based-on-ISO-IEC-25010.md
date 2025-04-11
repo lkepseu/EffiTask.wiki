@@ -24,7 +24,7 @@ Performance Efficiency | Response time | Measured with Lighthouse & Vercel Speed
   | Capacity | Load testing planned with Playwright. | tests/e2e/perf.test.ts (planned) 
 Compatibility | Co-existence | No conflicts. Frameworks and dependencies compatible. | package.json, nuxt.config.ts
   | Interoperability | API well decoupled from frontend. REST structure in place. | server/api/, (OpenAPI spec planned)
-Security | Confidentiality | Token-based auth to be added. GDPR compliance to be documented. | auth/*.ts, README.md
+Security | Confidentiality | Token-based auth to be added. GDPR compliance to be documented. | (to planned)
   | Integrity | Anti-tampering mechanisms not yet implemented. | (to be documented)
   | Non-repudiation | User action logs in progress. | server/utils/logger.ts, vercel logs
   | Auth & Authorization | JWT planned. Role-based access control to be integrated. | middleware/auth.ts, auth/token.ts (to planned) 
