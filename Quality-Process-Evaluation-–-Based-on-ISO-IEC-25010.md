@@ -1,7 +1,3 @@
-Absolutely! Here's the **English version** of the **wiki title, description**, and the **complete quality process evaluation table** (aligned with ISO/IEC 25010), adapted for EffiTask or similar projects using modern DevOps practices.
-
----
-
 ### 🧪 **Quality Process Evaluation – Based on ISO/IEC 25010**
 
 #### 📖 Overview
