@@ -1,4 +1,4 @@
-#### 📖 Overview
+### 📖 Overview
 
 This page provides a detailed evaluation of the **quality assurance processes** implemented in the **EffiTask** project, using the internationally recognized **ISO/IEC 25010 quality model**.  
 Each quality characteristic is broken down into sub-characteristics, with a clear mapping to implemented processes and direct references to files or configurations within the codebase.  
